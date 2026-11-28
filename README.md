@@ -2,83 +2,63 @@
 
 ### Mathematics & Advanced Statistics – Python Practical Project
 
-**A statistical analysis of employee performance, salary distribution, and promotion probability using Python.**
+**An end-to-end statistical analysis of employee performance, salary distribution and promotion probability using Python.**
 
 ---
 
 ## 📌 Project Overview
 
-This project focuses on analysing employee performance, salary distribution, completed projects, working hours, and promotion probability using Python and Advanced Statistics.
+This project analyses 4,000 synthetic employee records using Python and Advanced Statistics.
 
-A synthetic dataset containing **4,000 employee records** is generated and analysed using statistical methods, probability concepts, data visualization, and linear algebra operations.
-
-The project demonstrates how statistical techniques can help explore employee-related data and identify meaningful patterns.
-
----
+It explores employee salaries, completed projects, working hours, performance scores and promotion outcomes through statistical calculations, probability analysis, data visualization and linear algebra.
 
 ## 🎯 Project Objectives
 
-- Analyse employee salary using Mean, Median, and Mode.
-- Measure data dispersion using Variance and Standard Deviation.
-- Calculate employee promotion probability.
-- Perform conditional probability analysis.
-- Understand statistical distributions using visualizations.
+- Calculate Mean, Median and Mode.
+- Measure Variance and Standard Deviation.
+- Analyse employee promotion probability.
+- Perform Conditional Probability.
+- Visualize statistical distributions.
 - Calculate Skewness and Kurtosis.
-- Apply basic Linear Algebra operations using employee vectors.
-- Extract meaningful insights from the dataset.
+- Apply Linear Algebra using employee vectors.
+- Extract meaningful statistical insights.
 
 ---
 
 ## 📂 Dataset Information
 
-**Dataset Name:** `employee_performance.csv`
+**Dataset:** `employee_performance.csv`
 
-| Attribute | Description |
+| Feature | Description |
 |---|---|
-| Total Records | 4,000 Employees |
+| Total Records | 4,000 |
 | Total Columns | 8 |
-| Data Type | Structured CSV Dataset |
-| Dataset Category | Synthetic Employee Data |
-
-### Dataset Features
-
-| Column Name | Description |
-|---|---|
-| Employee_ID | Unique employee identification |
+| Employee_ID | Unique employee ID |
 | Age | Employee age |
 | Salary | Employee salary |
-| Projects_Completed | Number of completed projects |
-| Working_Hours | Employee working hours |
-| Performance_Score | Performance score (0–100) |
-| Promotion_Status | Promotion status (Yes/No) |
-| Department | Employee department |
-
-### Departments
-- IT
-- HR
-- Finance
-- Marketing
-- Sales
+| Projects_Completed | Completed projects |
+| Working_Hours | Working hours |
+| Performance_Score | Score (0–100) |
+| Promotion_Status | Yes / No |
+| Department | IT, HR, Finance, Marketing, Sales |
 
 ---
 
-## 🛠️ Technologies & Libraries Used
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Programming Language |
-| Jupyter Notebook | Development Environment |
-| Pandas | Data Manipulation and Analysis |
-| NumPy | Numerical Computation |
-| Matplotlib | Data Visualization |
-| Seaborn | Statistical Visualization |
-| SciPy | Statistical Analysis |
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
 
 ---
 
-## 📚 Project Tasks & Implementation
+# 📈 Practical Analysis & Visualizations
 
-### 1️⃣ Central Tendency & Dispersion
+## 1️⃣ Central Tendency & Dispersion
 
 Statistical calculations performed:
 
@@ -88,52 +68,80 @@ Statistical calculations performed:
 - Variance of Projects Completed
 - Standard Deviation of Projects Completed
 
-### 2️⃣ Probability & Events
+### Results
 
-- Probability of employees getting promoted.
-- Contingency Table between Promotion Status and Department.
-- Conditional Probability:
-
-  `P(Promotion | Performance_Score > 80)`
-
-### 3️⃣ Distributions & Visualization
-
-- Histogram of Performance Score with Gaussian Curve.
-- Skewness of Salary.
-- Kurtosis of Salary.
-- Q-Q Plot of Projects Completed.
-
-### 4️⃣ Linear Algebra Application
-
-Using the first five employee records:
-
-- Creation of employee work vectors.
-- Dot Product between two employee vectors.
-- Calculation of Norm 1 and Norm 2.
-- Calculation of angle between two employee vectors.
-- Visualization of employee work vectors.
-
----
-
-## 📈 Key Results & Findings
-
-The following results were obtained from the generated dataset:
-
-| Statistical Measure | Result |
+| Calculation | Result |
 |---|---:|
 | Mean Salary | ₹78,599.90 |
 | Median Salary | ₹78,339.50 |
 | Mode Salary | ₹91,213 |
 | Variance | 8.01 |
 | Standard Deviation | 2.83 |
-| Promotion Probability | 32.88% |
-| Conditional Probability | 82.17% |
-| Salary Skewness | 0.0984 |
-| Salary Kurtosis | -0.2776 |
 
-### Linear Algebra Results
+---
 
-| Operation | Result |
+## 2️⃣ Probability & Events
+
+### Promotion Probability
+
+- Total Employees: 4,000
+- Promoted Employees: 1,315
+- Not Promoted: 2,685
+
+**Promotion Probability: 32.88%**
+
+### Conditional Probability
+
+`P(Promotion | Performance_Score > 80)`
+
+**Result: 82.17%**
+
+### Department-wise Contingency Table
+
+| Department | Not Promoted | Promoted |
+|---|---:|---:|
+| Finance | 535 | 247 |
+| HR | 560 | 295 |
+| IT | 501 | 262 |
+| Marketing | 523 | 264 |
+| Sales | 566 | 247 |
+
+---
+
+## 3️⃣ Distributions & Visualization
+
+### Histogram of Performance Score with Gaussian Curve
+
+This histogram represents the distribution of employee performance scores. The Gaussian curve provides a normal distribution reference.
+
+![Histogram of Performance Score with Gaussian Curve](Histogram%20Of%20Performance%20Score%20with%20Gaussian%20Curve.png)
+
+### Skewness & Kurtosis of Salary
+
+| Statistical Measure | Result |
+|---|---:|
+| Skewness | 0.0984 |
+| Kurtosis | -0.2776 |
+
+**Interpretation:**
+- Salary distribution is approximately symmetrical with slight positive skewness.
+- Negative excess kurtosis indicates lighter tails than a normal distribution.
+
+### Q-Q Plot of Projects Completed
+
+The Q-Q Plot compares sample quantiles with theoretical normal quantiles to examine whether the project completion data follows a normal distribution.
+
+![Q-Q Plot of Projects Completed](Q-Q%20Plot%20of%20Projects%20Completed.png)
+
+---
+
+## 4️⃣ Linear Algebra Application
+
+The first five employee records were represented as vectors using Projects Completed and Working Hours.
+
+### Vector Calculation Results
+
+| Calculation | Result |
 |---|---:|
 | Employee 1 Vector | [10, 28] |
 | Employee 2 Vector | [7, 32] |
@@ -142,27 +150,23 @@ The following results were obtained from the generated dataset:
 | Norm 2 | 32.76 |
 | Angle Between Vectors | 7.31° |
 
-### 🔍 Important Insights
+### Employee Work Vector Visualization
 
-1. Approximately 32.88% of employees received promotions.
-2. Among employees with a Performance Score greater than 80, approximately 82.17% received promotions.
-3. Mean and median salaries are relatively close.
-4. Salary distribution is approximately symmetrical with slight positive skewness.
-5. HR has the highest department-wise promotion rate in this generated dataset.
+The following graph represents the work vectors of two employees.
 
-*Note: These findings are based on synthetic educational data. They do not represent actual employee statistics or establish causal relationships.*
+![Employee Work Vectors](Employee%20Work%20Vectors.png)
 
 ---
 
-## 📊 Project Visualizations
+# 🔍 Key Findings & Insights
 
-The project includes the following statistical visualizations:
+1. Approximately 32.88% of employees received promotions.
+2. Employees with Performance Scores greater than 80 had an 82.17% promotion rate.
+3. Mean and median salaries are relatively close.
+4. Salary distribution shows slight positive skewness.
+5. HR has the highest department-wise promotion rate in this generated dataset.
 
-1. Histogram of Performance Score with Gaussian Curve.
-2. Q-Q Plot of Projects Completed.
-3. Employee Work Vectors.
-
-These visualizations help understand data distribution, normality, and vector relationships.
+*These findings are based on synthetic educational data and do not establish causal relationships.*
 
 ---
 
@@ -172,14 +176,10 @@ These visualizations help understand data distribution, normality, and vector re
 Employee_Performance_Statistics_Analysis/
 │
 ├── employee_performance.csv
-│
 ├── Employee_Performance_Analysis.ipynb
 │
 ├── Employee Work Vectors.png
-│
-├── Histogram Of Performance Score
-│   with Gaussian Curve.png
-│
+├── Histogram Of Performance Score with Gaussian Curve.png
 ├── Q-Q Plot of Projects Completed.png
 │
 ├── Yashraj_Sharma_Employee_Performance_Project_Report.pdf
@@ -189,54 +189,39 @@ Employee_Performance_Statistics_Analysis/
 
 ---
 
-## 🚀 How to Run This Project
+## 🚀 How to Run the Project
 
-### Step 1: Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/Yashraj-datascience-ml/Employee_Performance_Statistics_Analysis.git
 ```
 
-### Step 2: Navigate to the Project Folder
-
-```bash
-cd Employee_Performance_Statistics_Analysis
-```
-
-### Step 3: Install Required Libraries
+### 2. Install Required Libraries
 
 ```bash
 pip install pandas numpy matplotlib seaborn scipy
 ```
 
-### Step 4: Launch Jupyter Notebook
+### 3. Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-### Step 5: Open the Notebook
+### 4. Open Notebook
 
-Open `Employee_Performance_Analysis.ipynb` and run the cells sequentially.
+Open `Employee_Performance_Analysis.ipynb` and execute the cells sequentially.
 
-Make sure `employee_performance.csv` is present in the same folder.
+Make sure the CSV dataset is in the same folder.
 
 ---
 
 ## 📄 Project Report
 
-The complete practical report is available in PDF format:
+The complete PDF report is available in this repository:
 
 `Yashraj_Sharma_Employee_Performance_Project_Report.pdf`
-
-It includes:
-- Project Overview
-- Dataset Description
-- Theory Questions and Answers
-- Python Practical Calculations
-- Statistical Visualizations
-- Linear Algebra Applications
-- Key Findings and Conclusion
 
 ---
 
@@ -244,19 +229,13 @@ It includes:
 
 **Yashraj Sharma**
 
-Python | Data Science | Advanced Statistics | Data Analysis
+Python | Data Science | Statistical Analysis
 
----
-
-## 🎓 Academic Project
-
-**Subject:** Mathematics & Advanced Statistics  
-**Programming Language:** Python  
-**Development Environment:** Jupyter Notebook  
 **Institute:** Red & White Skill Education
 
+**Subject:** Mathematics & Advanced Statistics
+
 ---
 
-⭐ If you find this project useful, feel free to explore the notebook and its analysis.
+⭐ Thank you for visiting my project repository!
 
-**Thank you for visiting this repository!**
